@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use enviGraph or enviBioSynth in your research, please cite the paper below."
+title: "enviGraph: Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction"
+type: software
+license: AGPL-3.0-only
+repository-code: "https://github.com/IrsyaadRJ/enviGraph"
+url: "https://irsyaadrj.github.io/enviGraph/"
+authors:
+  - family-names: Rijwan
+    given-names: Irsyaad
+    affiliation: "School of Computer Science, University of Auckland, Auckland, New Zealand"
+    email: "irij533@aucklanduni.ac.nz"
+  - family-names: Brydon
+    given-names: Liam
+    affiliation: "School of Computer Science, University of Auckland; enviPath Limited, Auckland, New Zealand"
+  - family-names: Jared
+    given-names: Aidan
+    affiliation: "School of Computer Science, University of Auckland, Auckland, New Zealand"
+  - family-names: Wicker
+    given-names: "Jörg Simon"
+    affiliation: "School of Computer Science, University of Auckland; enviPath Limited, Auckland, New Zealand"
+keywords:
+  - biodegradation
+  - biotransformation
+  - pathway prediction
+  - graph-to-sequence
+  - synthetic reaction data
+  - cheminformatics
+  - enviPath
+preferred-citation:
+  type: article
+  title: "Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction"
+  year: 2026
+  journal: "arXiv preprint arXiv:2610.19640 (submitted to Journal of Cheminformatics)"
+  doi: "10.48550/arXiv.2610.19640"
+  url: "https://arxiv.org/abs/2610.19640"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2610.19640"
+      description: "arXiv preprint DOI"
+    - type: other
+      value: "arXiv:2610.19640"
+      description: "arXiv identifier (cs.LG)"
+  authors:
+    - family-names: Rijwan
+      given-names: Irsyaad
+    - family-names: Brydon
+      given-names: Liam
+    - family-names: Jared
+      given-names: Aidan
+    - family-names: Wicker
+      given-names: "Jörg Simon"

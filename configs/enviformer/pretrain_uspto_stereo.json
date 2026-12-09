@@ -1,0 +1,21 @@
+{
+  "_description": "Canonical enviFormer USPTO-Stereo pretraining configuration",
+  "_script": "scripts/pretrain.sh configs/enviformer/pretrain_uspto_stereo.json",
+  "model_name": "EnviFormerModel",
+  "compile": false,
+  "preprocessor": "envipath",
+  "data_name": "uspto_stereo",
+  "tokenizer": "regex",
+  "max_len": 256,
+  "min_len": 0,
+  "augment_count": -1,
+  "debug": false,
+  "gpus": 1,
+  "epochs": 250,
+  "batch_size": 128,
+  "lr": 2.0,
+  "patience": 10,
+  "monitor_metric": "val_seq_acc",
+  "resume": false,
+  "resume_from": ""
+}

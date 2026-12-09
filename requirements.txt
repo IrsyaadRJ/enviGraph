@@ -1,0 +1,19 @@
+# Core runtime dependencies for both envibiosynth (data curation) and envigraph (models & evaluation)
+torch>=2.1
+pytorch-lightning>=2.1
+tensorboard>=2.14
+rdkit>=2023.9
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+networkx>=3.1
+joblib>=1.3
+tqdm>=4.66
+matplotlib>=3.8
+psutil>=5.9
+py4j>=0.10.9.7
+pyyaml>=6.0
+python-dotenv>=1.0
+envipath-python>=0.2.4
+pytest>=8.0

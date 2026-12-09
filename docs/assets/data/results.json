@@ -1,0 +1,1776 @@
+{
+  "fine_tuned_pr_auc": [
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.17528690893648902",
+      "standard_deviation": "0.054055196544079635"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.11199960036388439",
+      "standard_deviation": "0.03686664196283691"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.13047385694947627",
+      "standard_deviation": "0.028309439995696246"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.08773793246495927",
+      "standard_deviation": "0.026899991360745654"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.04372090117451762",
+      "standard_deviation": "0.044760194919988956"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.018499799293908555",
+      "standard_deviation": "0.021485869493799787"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1106492275662576",
+      "standard_deviation": "0.03381553749792734"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.051146825121871665",
+      "standard_deviation": "0.024242024469282957"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.10558651557492021",
+      "standard_deviation": "0.018834825730128294"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.07089495102393745",
+      "standard_deviation": "0.021893694221292056"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.06028339371200402",
+      "standard_deviation": "0.060255092061185345"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.013819438815639393",
+      "standard_deviation": "0.009732927108734765"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1688552424244957",
+      "standard_deviation": "0.04289523362197703"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.0893292637173286",
+      "standard_deviation": "0.034657667231492176"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.17477188200243227",
+      "standard_deviation": "0.031694070565932105"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.11589272878620137",
+      "standard_deviation": "0.02900767465208447"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1541323750182532",
+      "standard_deviation": "0.06129087650457029"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.03757437005976279",
+      "standard_deviation": "0.016542000709019823"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1631779205850539",
+      "standard_deviation": "0.05187910871391801"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.09223501264522349",
+      "standard_deviation": "0.04723418426890745"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1824194377376896",
+      "standard_deviation": "0.03939743624809603"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.12972211108134485",
+      "standard_deviation": "0.03752515349023782"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.13696545115735556",
+      "standard_deviation": "0.0703876762167848"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.04445719474433123",
+      "standard_deviation": "0.022026521829390362"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.20205487085604446",
+      "standard_deviation": "0.050273573710531025"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.10970676955061899",
+      "standard_deviation": "0.029171904785128912"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1538594899007725",
+      "standard_deviation": "0.037064581322180816"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.11906290689255622",
+      "standard_deviation": "0.03522098494123219"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.017357085535859185",
+      "standard_deviation": "0.017067650775332312"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.009698650252303433",
+      "standard_deviation": "0.0040650108128984985"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.10687193713957979",
+      "standard_deviation": "0.02699870972404216"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.05199764174830803",
+      "standard_deviation": "0.016527601984580812"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.10347072201837536",
+      "standard_deviation": "0.02393693988613957"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.09828476350563113",
+      "standard_deviation": "0.04590771968523401"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.04281482955082768",
+      "standard_deviation": "0.03330617326806987"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.01933939712233568",
+      "standard_deviation": "0.01352258299023674"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.14812339456159657",
+      "standard_deviation": "0.048149461540561427"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.06804685043707254",
+      "standard_deviation": "0.025212207233363388"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.14889555258903667",
+      "standard_deviation": "0.03819940012921679"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.12610924376010216",
+      "standard_deviation": "0.05745371583314006"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.11152740697856978",
+      "standard_deviation": "0.04857535153485286"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.037483183647677956",
+      "standard_deviation": "0.014796081967002087"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1691997764687311",
+      "standard_deviation": "0.06520899643499672"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.07764732794383242",
+      "standard_deviation": "0.02814497047075299"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.15198073549212232",
+      "standard_deviation": "0.03238709725689687"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.14774788544366396",
+      "standard_deviation": "0.05307125482365662"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.06125241143951692",
+      "standard_deviation": "0.037410524724221614"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.03965312908065108",
+      "standard_deviation": "0.027135273547278203"
+    }
+  ],
+  "fine_tuned_topk": [
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.29487158202038494",
+      "standard_deviation": "0.05721553766662635"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5300947054431279",
+      "standard_deviation": "0.05643330260412921"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.2684746684218063",
+      "standard_deviation": "0.0504349636634886"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5246899117141994",
+      "standard_deviation": "0.0625516463537027"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.10763930111756198",
+      "standard_deviation": "0.08686202573309497"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.34368385237950455",
+      "standard_deviation": "0.10884226409674706"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.22885867167379773",
+      "standard_deviation": "0.046910450418361366"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.3959440474889579",
+      "standard_deviation": "0.0690703160200846"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.24290343587552474",
+      "standard_deviation": "0.04160271807033831"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.47461628667633776",
+      "standard_deviation": "0.057991266488100435"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.16059600624818016",
+      "standard_deviation": "0.09852832220310567"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.35086041172997695",
+      "standard_deviation": "0.14967999712738128"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.3073523071467815",
+      "standard_deviation": "0.05812748625601312"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5296125823407019",
+      "standard_deviation": "0.05541976472641562"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.32314259803270984",
+      "standard_deviation": "0.04856094186791423"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5999591986373839",
+      "standard_deviation": "0.04145026179077595"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.34487778726909163",
+      "standard_deviation": "0.09897489431438129"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.529778112386808",
+      "standard_deviation": "0.1094212108266702"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.28647997337945014",
+      "standard_deviation": "0.049827465817093415"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5204405079825248",
+      "standard_deviation": "0.06910651253438986"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.3324107247899308",
+      "standard_deviation": "0.0507786082355221"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.6097013161658127",
+      "standard_deviation": "0.05103301104548976"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.28811506528897834",
+      "standard_deviation": "0.10295811607286284"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5766189527059092",
+      "standard_deviation": "0.12816574169794664"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.35500526352218914",
+      "standard_deviation": "0.05227430572792558"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5941494544556618",
+      "standard_deviation": "0.0768605839394841"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.31649912476137443",
+      "standard_deviation": "0.04613753541481198"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5632119761390788",
+      "standard_deviation": "0.06992603754822224"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.06279895627721714",
+      "standard_deviation": "0.035326400013867464"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.26298524342002605",
+      "standard_deviation": "0.08332211056645387"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.24585493627748267",
+      "standard_deviation": "0.0324995217552976"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.46125131133950703",
+      "standard_deviation": "0.05318163227949159"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.2484177270263595",
+      "standard_deviation": "0.052063679546520684"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5092490061541964",
+      "standard_deviation": "0.044666744235647746"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.12477928673580847",
+      "standard_deviation": "0.05452367256642945"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.379075393205828",
+      "standard_deviation": "0.1393499740666193"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.28217981363573563",
+      "standard_deviation": "0.06261115445502055"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.48208768129233487",
+      "standard_deviation": "0.05948306094660693"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.3076649328010853",
+      "standard_deviation": "0.052281062512964535"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5800681261671078",
+      "standard_deviation": "0.06978697796562146"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.25212295755774017",
+      "standard_deviation": "0.05185083065451735"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.4918796179665745",
+      "standard_deviation": "0.11369640604088756"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.2982565894370239",
+      "standard_deviation": "0.07173982554864325"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5352042402922378",
+      "standard_deviation": "0.06944248295566043"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.3004210777487512",
+      "standard_deviation": "0.04417299808289992"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.6018256761314561",
+      "standard_deviation": "0.060836330696443924"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.11918367461845722",
+      "standard_deviation": "0.0707801261359781"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5031920575398836",
+      "standard_deviation": "0.1700510468787431"
+    }
+  ],
+  "ps_metrics": [
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.13569157552174752",
+      "standard_deviation": "0.04145254809304404"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.2508112802377112",
+      "standard_deviation": "0.05105361433692826"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.4856882717095576",
+      "standard_deviation": "0.04231906127290554"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.07955386257384568",
+      "standard_deviation": "0.039749387577656545"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.11599857783107212",
+      "standard_deviation": "0.023045817551078523"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.2613015708928541",
+      "standard_deviation": "0.042453207744022066"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.4916934538449386",
+      "standard_deviation": "0.06009159767362615"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.06882945752885156",
+      "standard_deviation": "0.02700209194499333"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.029697213660841073",
+      "standard_deviation": "0.02501020731111545"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.07282966630792717",
+      "standard_deviation": "0.05189852977670148"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.31729482272960535",
+      "standard_deviation": "0.1270716305287604"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.013846525859511766",
+      "standard_deviation": "0.015481380326167605"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.11601324022549213",
+      "standard_deviation": "0.029100221653099147"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.22733637838739312",
+      "standard_deviation": "0.043358044572931236"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.4629578963426276",
+      "standard_deviation": "0.057618382860302485"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.07176684770639245",
+      "standard_deviation": "0.023472820779929973"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.09711906268510678",
+      "standard_deviation": "0.029769875083709783"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.23208743370949866",
+      "standard_deviation": "0.04024427699418938"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.4283300344623837",
+      "standard_deviation": "0.060885192342278044"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.0482802082036023",
+      "standard_deviation": "0.0114922441988088"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.0241048496456243",
+      "standard_deviation": "0.018915666831914472"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.07564874738787782",
+      "standard_deviation": "0.06370159143091969"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.238158821854474",
+      "standard_deviation": "0.044083613153254916"
+    },
+    {
+      "model": "enviFormer",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.010302165945544067",
+      "standard_deviation": "0.007578404908803646"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1544749432063005",
+      "standard_deviation": "0.04238964663273823"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.28960804255437206",
+      "standard_deviation": "0.035109837077200896"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5388561172955497",
+      "standard_deviation": "0.06590780368900548"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.086475431959263",
+      "standard_deviation": "0.026614625525611717"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1220421674734831",
+      "standard_deviation": "0.043770904320104616"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.2737757179331676",
+      "standard_deviation": "0.07236466278998784"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5240467272925325",
+      "standard_deviation": "0.06629523610401436"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.11071201277044071",
+      "standard_deviation": "0.04877134632542568"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.030425546368900016",
+      "standard_deviation": "0.021421117728675526"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.08741077762816893",
+      "standard_deviation": "0.0743563956039568"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.3670436246523203",
+      "standard_deviation": "0.14728693077730642"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Uncurated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.026534065847722717",
+      "standard_deviation": "0.019542761792885586"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.1416019178243311",
+      "standard_deviation": "0.04065651178323321"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.2734899167771373",
+      "standard_deviation": "0.04002221420435403"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5073486945539823",
+      "standard_deviation": "0.06024511035073984"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.08290397829625346",
+      "standard_deviation": "0.019904995249291773"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.12007651121597229",
+      "standard_deviation": "0.030383978267511467"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.26830574501225984",
+      "standard_deviation": "0.05421012811529778"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.5394564321320182",
+      "standard_deviation": "0.051183460439899096"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.10790621790907662",
+      "standard_deviation": "0.04170868683801964"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.033498770838339915",
+      "standard_deviation": "0.02862351730520414"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_1_acc",
+      "fold_count": "10",
+      "mean": "0.06807636807636808",
+      "standard_deviation": "0.06238749062848322"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "metric": "top_5_acc",
+      "fold_count": "10",
+      "mean": "0.3303756227669271",
+      "standard_deviation": "0.12767985834541687"
+    },
+    {
+      "model": "enviGraph",
+      "pretraining_source": "PS-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "metric": "pr_auc",
+      "fold_count": "10",
+      "mean": "0.023004303599143138",
+      "standard_deviation": "0.024281624631105392"
+    }
+  ],
+  "source_comparison": [
+    {
+      "model": "enviFormer",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "strongest_machine_readable_uspto_source": "USPTO-MIT",
+      "uspto_mean": "0.1688552424244957",
+      "merged_mean": "0.17528690893648902",
+      "merged_minus_uspto": "0.006431666511993311",
+      "raw_p_value": "0.556640625",
+      "adjusted_q_value": "0.6852652855497038"
+    },
+    {
+      "model": "enviFormer",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.09223501264522349",
+      "merged_mean": "0.11199960036388439",
+      "merged_minus_uspto": "0.019764587718660895",
+      "raw_p_value": "0.232421875",
+      "adjusted_q_value": "0.3689549289049236"
+    },
+    {
+      "model": "enviFormer",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.1824194377376896",
+      "merged_mean": "0.13047385694947627",
+      "merged_minus_uspto": "-0.05194558078821332",
+      "raw_p_value": "0.001953125",
+      "adjusted_q_value": "0.008634382387706856"
+    },
+    {
+      "model": "enviFormer",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.12972211108134485",
+      "merged_mean": "0.08773793246495927",
+      "merged_minus_uspto": "-0.04198417861638558",
+      "raw_p_value": "0.001953125",
+      "adjusted_q_value": "0.008634382387706856"
+    },
+    {
+      "model": "enviFormer",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "strongest_machine_readable_uspto_source": "USPTO-MIT",
+      "uspto_mean": "0.1541323750182532",
+      "merged_mean": "0.04372090117451762",
+      "merged_minus_uspto": "-0.11041147384373556",
+      "raw_p_value": "0.00390625",
+      "adjusted_q_value": "0.013887238593155894"
+    },
+    {
+      "model": "enviFormer",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.04445719474433123",
+      "merged_mean": "0.018499799293908555",
+      "merged_minus_uspto": "-0.025957395450422673",
+      "raw_p_value": "0.01953125",
+      "adjusted_q_value": "0.049556902985074626"
+    },
+    {
+      "model": "enviGraph",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.1691997764687311",
+      "merged_mean": "0.20205487085604446",
+      "merged_minus_uspto": "0.03285509438731335",
+      "raw_p_value": "0.01953125",
+      "adjusted_q_value": "0.049556902985074626"
+    },
+    {
+      "model": "enviGraph",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.07764732794383242",
+      "merged_mean": "0.10970676955061899",
+      "merged_minus_uspto": "0.03205944160678657",
+      "raw_p_value": "0.00390625",
+      "adjusted_q_value": "0.013887238593155894"
+    },
+    {
+      "model": "enviGraph",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.15198073549212232",
+      "merged_mean": "0.1538594899007725",
+      "merged_minus_uspto": "0.0018787544086501795",
+      "raw_p_value": "0.6953125",
+      "adjusted_q_value": "0.7933095637583892"
+    },
+    {
+      "model": "enviGraph",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.14774788544366396",
+      "merged_mean": "0.11906290689255622",
+      "merged_minus_uspto": "-0.028684978551107743",
+      "raw_p_value": "0.009765625",
+      "adjusted_q_value": "0.02921875"
+    },
+    {
+      "model": "enviGraph",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "strongest_machine_readable_uspto_source": "USPTO-MIT",
+      "uspto_mean": "0.11152740697856978",
+      "merged_mean": "0.017357085535859185",
+      "merged_minus_uspto": "-0.09417032144271059",
+      "raw_p_value": "0.001953125",
+      "adjusted_q_value": "0.008634382387706856"
+    },
+    {
+      "model": "enviGraph",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "strongest_machine_readable_uspto_source": "USPTO-Stereo",
+      "uspto_mean": "0.03965312908065108",
+      "merged_mean": "0.009698650252303433",
+      "merged_minus_uspto": "-0.029954478828347647",
+      "raw_p_value": "0.009765625",
+      "adjusted_q_value": "0.02921875"
+    }
+  ],
+  "matched_architecture": [
+    {
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.20205487085604446",
+      "enviformer_mean": "0.17528690893648902",
+      "envigraph_minus_enviformer": "0.02676796191955544"
+    },
+    {
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.10970676955061899",
+      "enviformer_mean": "0.11199960036388439",
+      "envigraph_minus_enviformer": "-0.002292830813265395"
+    },
+    {
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.1538594899007725",
+      "enviformer_mean": "0.13047385694947627",
+      "envigraph_minus_enviformer": "0.023385632951296226"
+    },
+    {
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.11906290689255622",
+      "enviformer_mean": "0.08773793246495927",
+      "envigraph_minus_enviformer": "0.03132497442759695"
+    },
+    {
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.017357085535859185",
+      "enviformer_mean": "0.04372090117451762",
+      "envigraph_minus_enviformer": "-0.026363815638658437"
+    },
+    {
+      "pretraining_source": "PSD-Curated",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.009698650252303433",
+      "enviformer_mean": "0.018499799293908555",
+      "envigraph_minus_enviformer": "-0.008801149041605122"
+    },
+    {
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.10687193713957979",
+      "enviformer_mean": "0.1106492275662576",
+      "envigraph_minus_enviformer": "-0.003777290426677807"
+    },
+    {
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.05199764174830803",
+      "enviformer_mean": "0.051146825121871665",
+      "envigraph_minus_enviformer": "0.0008508166264363654"
+    },
+    {
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.10347072201837536",
+      "enviformer_mean": "0.10558651557492021",
+      "envigraph_minus_enviformer": "-0.0021157935565448566"
+    },
+    {
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.09828476350563113",
+      "enviformer_mean": "0.07089495102393745",
+      "envigraph_minus_enviformer": "0.027389812481693684"
+    },
+    {
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.04281482955082768",
+      "enviformer_mean": "0.06028339371200402",
+      "envigraph_minus_enviformer": "-0.017468564161176342"
+    },
+    {
+      "pretraining_source": "USPTO-50K",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.01933939712233568",
+      "enviformer_mean": "0.013819438815639393",
+      "envigraph_minus_enviformer": "0.005519958306696288"
+    },
+    {
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.14812339456159657",
+      "enviformer_mean": "0.1688552424244957",
+      "envigraph_minus_enviformer": "-0.02073184786289914"
+    },
+    {
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.06804685043707254",
+      "enviformer_mean": "0.0893292637173286",
+      "envigraph_minus_enviformer": "-0.02128241328025607"
+    },
+    {
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.14889555258903667",
+      "enviformer_mean": "0.17477188200243227",
+      "envigraph_minus_enviformer": "-0.0258763294133956"
+    },
+    {
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.12610924376010216",
+      "enviformer_mean": "0.11589272878620137",
+      "envigraph_minus_enviformer": "0.01021651497390079"
+    },
+    {
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.11152740697856978",
+      "enviformer_mean": "0.1541323750182532",
+      "envigraph_minus_enviformer": "-0.042604968039683416"
+    },
+    {
+      "pretraining_source": "USPTO-MIT",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.037483183647677956",
+      "enviformer_mean": "0.03757437005976279",
+      "envigraph_minus_enviformer": "-9.118641208483158e-05"
+    },
+    {
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.1691997764687311",
+      "enviformer_mean": "0.1631779205850539",
+      "envigraph_minus_enviformer": "0.006021855883677207"
+    },
+    {
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "bbd",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.07764732794383242",
+      "enviformer_mean": "0.09223501264522349",
+      "envigraph_minus_enviformer": "-0.014587684701391074"
+    },
+    {
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.15198073549212232",
+      "enviformer_mean": "0.1824194377376896",
+      "envigraph_minus_enviformer": "-0.030438702245567273"
+    },
+    {
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "soil",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.14774788544366396",
+      "enviformer_mean": "0.12972211108134485",
+      "envigraph_minus_enviformer": "0.018025774362319114"
+    },
+    {
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "single",
+      "envigraph_mean": "0.06125241143951692",
+      "enviformer_mean": "0.13696545115735556",
+      "envigraph_minus_enviformer": "-0.07571303971783863"
+    },
+    {
+      "pretraining_source": "USPTO-Stereo",
+      "target_dataset": "sludge",
+      "evaluation_scope": "multi",
+      "envigraph_mean": "0.03965312908065108",
+      "enviformer_mean": "0.04445719474433123",
+      "envigraph_minus_enviformer": "-0.004804065663680149"
+    }
+  ]
+}

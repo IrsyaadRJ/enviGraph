@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>enviGraph: Synthetic Reaction Data and Graph-to-Sequence Biodegradation Prediction</title>
+  <meta name="description" content="Official project page for enviGraph and enviBioSynth: synthetic reaction data from EAWAG-BBD transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top"><span class="brand-dot"></span>enviGraph</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#envibiosynth">Data Curation</a>
+        <a href="#results">Results</a>
+        <a href="#quickstart">Quickstart</a>
+        <a href="#citation">Citation</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="container">
+        <div class="venue-pill">arXiv:2610.19640 &middot; Journal of Cheminformatics (Submitted, 2026)</div>
+        <h1>Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction</h1>
+        <p class="authors">
+          Irsyaad Rijwan<sup>1*</sup>,
+          Liam Brydon<sup>1,2</sup>,
+          Aidan Jared<sup>1</sup>,
+          J&ouml;rg Simon Wicker<sup>1,2</sup>
+        </p>
+        <p class="affiliations">
+          <span><sup>1</sup> School of Computer Science, University of Auckland, New Zealand</span>
+          <span><sup>2</sup> enviPath Limited, Auckland, New Zealand</span>
+        </p>
+        <div class="cta-row">
+          <a id="link-github" class="pill primary" href="https://github.com/IrsyaadRJ/enviGraph" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <a class="pill" href="https://colab.research.google.com/github/IrsyaadRJ/enviGraph/blob/main/notebooks/envigraph_quickstart_demo.ipynb" target="_blank" rel="noopener noreferrer">Open in Colab</a>
+          <a id="link-arxiv" class="pill" href="https://arxiv.org/abs/2610.19640" target="_blank" rel="noopener noreferrer">Paper (arXiv:2610.19640)</a>
+          <a id="link-zenodo" class="pill pending">Seeds &amp; Checkpoints &middot; Zenodo (Coming Soon)</a>
+          <a class="pill" href="#citation">BibTeX</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overview & Framework -->
+    <section id="overview">
+      <div class="container">
+        <h2>Overview</h2>
+        <p class="lead">
+          Environmental biodegradation datasets are small compared with organic-synthesis repositories, so neural reaction predictors commonly pretrain on USPTO reactions before fine-tuning on microbial degradation pathways. We introduce <strong>enviGraph</strong> (paired with the <strong>enviBioSynth</strong> data curation pipeline), combining depth-1 synthetic reaction pretraining from curated xenobiotic seeds and EAWAG-BBD transformation rules with a directed graph-to-sequence Transformer evaluated across ten pathway-aware folds of BBD, Soil, and Sludge.
+        </p>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">1.09M &rarr; 776.9k</div>
+            <div class="stat-label">Unique PSD seed structures curated into 776,851 balanced depth-1 reactions across 120 SMIRKS</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">56.1% &rarr; 23.5%</div>
+            <div class="stat-label">Top-5 rule concentration reduced via 90th-percentile capping (36,526 pairs/SMIRKS)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">0.202 / 0.594</div>
+            <div class="stat-label">Best BBD single-gen PR-AUC &amp; exact Top-5 accuracy (enviGraph + PSD-Curated)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">4 / 4 Soil Multi</div>
+            <div class="stat-label">enviGraph leads enviFormer on Soil multi-generation PR-AUC under every primary source</div>
+          </div>
+        </div>
+
+        <figure class="figure-card">
+          <div class="figure-surface">
+            <img src="assets/figures/enviGraph-framework.svg" alt="The integrated enviGraph framework covering synthetic reaction curation, directed graph encoder with relative-attention Transformer decoder, 10-fold pathway-aware fine-tuning, and single/multi-generation evaluation." />
+          </div>
+          <figcaption class="figure-caption">
+            <strong>Figure 1. Integrated enviGraph framework.</strong> (a) Public environmental seeds (PubChem, NORMAN SusDat, EPA DSSTox) are combined with EAWAG-BBD rules at depth 1 and filtered through a deterministic curation pipeline to produce <code>PSD-Curated</code>. (b) Reactant SMILES are encoded as directed molecular graphs (4-iteration D-GAT-GRU + 6-layer <code>AttnEncoderXL</code>) and decoded autoregressively with 6-layer <code>TransformerDecoderXL</code> (clipped signed offset &plusmn;4). (c–d) Pretrained weights are fine-tuned across ten pathway-aware folds and evaluated on single-generation product prediction and recursive multi-generation pathway prediction.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- enviBioSynth Data Curation -->
+    <section id="envibiosynth">
+      <div class="container">
+        <h2>Synthetic Data Pipeline (<code>envibiosynth</code>)</h2>
+        <p class="lead">
+          Four public seed inventories (1,168,683 cleaned records &rarr; 1,090,572 unique PSD structures) are reacted at depth 1 with 289 executable EAWAG-BBD SMIRKS rules, then passed through a six-stage curation pipeline:
+        </p>
+
+        <div class="funnel-grid">
+          <div class="funnel-step">
+            <div class="step-num">STAGE 01</div>
+            <div class="step-title">Depth-1 Generation</div>
+            <div class="step-count">2,003,522 rows &middot; 135 SMIRKS</div>
+            <div class="step-note">Chunked RDKit SMIRKS execution on 1,090,572 unique PSD seeds; largest organic fragment per product.</div>
+          </div>
+          <div class="funnel-step">
+            <div class="step-num">STAGE 02</div>
+            <div class="step-title">Isotope Norm &amp; Pair Dedup</div>
+            <div class="step-count">1,935,577 rows &middot; 134 SMIRKS</div>
+            <div class="step-note">Normalizing isotopes (rather than dropping rows) prevents losing 55 rare rules while stripping labels.</div>
+          </div>
+          <div class="funnel-step">
+            <div class="step-num">STAGE 03</div>
+            <div class="step-title">Asymmetric Atom-Loss Filter</div>
+            <div class="step-count">1,923,056 rows (&minus;12,521)</div>
+            <div class="step-note">Drops extreme fragmentation (&gt;45 heavy atoms lost, p99) while keeping unbounded conjugation gains.</div>
+          </div>
+          <div class="funnel-step">
+            <div class="step-num">STAGE 04</div>
+            <div class="step-title">Concrete-SMILES Guard</div>
+            <div class="step-count">1,826,618 rows (&minus;96,438)</div>
+            <div class="step-note">Removes canonical reactants/products containing query bonds (<code>~</code>) or dummy atoms (<code>*</code>).</div>
+          </div>
+          <div class="funnel-step">
+            <div class="step-num">STAGE 05</div>
+            <div class="step-title">Exact Evaluation-Pair Scrub</div>
+            <div class="step-count">1,826,192 rows (&minus;426)</div>
+            <div class="step-note">Excludes pairs matching BBD, Soil, or Sludge evaluation reactions before rule capping.</div>
+          </div>
+          <div class="funnel-step">
+            <div class="step-num">STAGE 06</div>
+            <div class="step-title">90th-Percentile Rule Cap</div>
+            <div class="step-count">776,851 rows &middot; 120 SMIRKS</div>
+            <div class="step-note">Caps frequent rules at 36,526 pairs/SMIRKS without oversampling rare rules (top-5 share 56.1% &rarr; 23.5%).</div>
+          </div>
+        </div>
+
+        <div class="notice">
+          <strong>Data &amp; Rule Redistribution Boundary:</strong> Seed compound inventories, trained model checkpoints, evaluation outputs, and AGPL-3.0 code are released publicly. Consistent with enviPath access terms, the inherited EAWAG-BBD transformation rules and the generated synthetic corpora (<code>PSD-Curated</code>, <code>PS-Curated</code>, <code>PS-Uncurated</code>) are not redistributed; users fetch rules directly with their own enviPath credentials and reproduce the corpora locally using <code>envibiosynth</code>.
+        </div>
+      </div>
+    </section>
+
+    <!-- Benchmark Results -->
+    <section id="results">
+      <div class="container">
+        <h2>Experimental Results</h2>
+        <p class="lead">
+          All numbers below are loaded directly from the verified publication result tables (10 pathway-aware folds per target dataset, mean &plusmn; sample SD).
+        </p>
+
+        <div class="tab-bar" role="tablist" aria-label="Result tables">
+          <button class="tab-btn active" data-tab="pr-auc" type="button">Fine-Tuned PR-AUC (Table 3)</button>
+          <button class="tab-btn" data-tab="topk" type="button">Exact Top-1 / Top-5 (Table 4)</button>
+          <button class="tab-btn" data-tab="source-effect" type="button">PSD-Curated vs. USPTO (Wilcoxon)</button>
+          <button class="tab-btn" data-tab="matched-arch" type="button">enviGraph &minus; enviFormer (&Delta;)</button>
+        </div>
+
+        <div class="table-wrap" id="results-table-mount">
+          <div class="table-note">Loading verified results&hellip;</div>
+        </div>
+
+        <figure class="figure-card">
+          <div class="figure-surface">
+            <img src="assets/figures/enviGraph-source-deltas.png" alt="Paired ten-fold PR-AUC differences (PSD-Curated minus strongest USPTO source) across BBD, Soil, and Sludge for enviGraph and enviFormer." />
+          </div>
+          <figcaption class="figure-caption">
+            <strong>Figure 2. Pretraining source effect (<code>PSD-Curated</code> minus post-hoc strongest USPTO source).</strong> Markers show paired ten-fold mean PR-AUC differences with &plusmn;1 SD error bars; filled markers denote Benjamini&ndash;Hochberg adjusted <em>q</em> &lt; 0.05.
+          </figcaption>
+        </figure>
+
+        <div class="takeaways">
+          <div class="takeaway-card">
+            <strong>Domain-aligned BBD gains</strong>
+            <code>PSD-Curated</code> achieves the highest BBD mean PR-AUC for both models in single- and multi-generation tasks (<code>enviGraph</code> +0.033 single, <em>q</em> = 0.0496; +0.032 multi, <em>q</em> = 0.0139 vs. <code>USPTO-Stereo</code>) and the highest exact Top-1 (<code>0.355</code>) and Top-5 (<code>0.594</code>).
+          </div>
+          <div class="takeaway-card">
+            <strong>Target-dependent transfer on Soil &amp; Sludge</strong>
+            Strongest USPTO corpora outperform <code>PSD-Curated</code> in 7 of 8 Soil and Sludge comparisons (<em>q</em> &lt; 0.05), where general organic chemistry provides broader reaction diversity than EAWAG-BBD rules.
+          </div>
+          <div class="takeaway-card">
+            <strong>Graph advantage in recursive multi-generation Soil search</strong>
+            <code>enviGraph</code> beats <code>enviFormer</code> on Soil multi-generation PR-AUC under all four primary pretraining sources (+0.010 to +0.031, peaking at <code>0.148 &plusmn; 0.053</code>) and doubles its matched-source win share on multi-generation (6/12) versus single-generation (3/12).
+          </div>
+          <div class="takeaway-card">
+            <strong>Effect of seed scale and curation</strong>
+            Expanding from the <code>PS</code> mixture (103k seeds) to <code>PSD-Curated</code> (1.09M seeds) produces the strongest mean among the three synthetic corpora in 20 of 24 model&ndash;target&ndash;metric combinations.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quickstart -->
+    <section id="quickstart">
+      <div class="container">
+        <h2>Quickstart &amp; Reproducibility</h2>
+        <p class="lead">
+          Install both packages in one editable environment. Offline unit tests run without Java, GPU, or network credentials.
+        </p>
+
+        <h3>1. Install &amp; verify offline suite</h3>
+        <div class="code-block">
+          <button class="copy-btn" type="button">Copy</button>
+          <pre>git clone https://github.com/IrsyaadRJ/enviGraph.git
+cd enviGraph
+python -m venv .venv &amp;&amp; source .venv/bin/activate
+pip install -e ".[dev]"
+pytest -v</pre>
+        </div>
+
+        <h3>2. Optional Java 22 + enviRule JAR (for <code>--preprocessor envipath</code>)</h3>
+        <div class="code-block">
+          <button class="copy-btn" type="button">Copy</button>
+          <pre>python scripts/fetch_envirule_jar.py
+python -m envigraph.data.download_envipath --output-dir data/envipath
+python -m envigraph.data.download_uspto --datasets uspto_50k uspto_mit uspto_stereo</pre>
+        </div>
+
+        <h3>3. Curate synthetic reactions &amp; train / evaluate</h3>
+        <div class="code-block">
+          <button class="copy-btn" type="button">Copy</button>
+          <pre># Fetch EAWAG-BBD rules using your enviPath credentials (.env), generate depth-1, and curate
+envibiosynth fetch-rules --output data/rules.json
+envibiosynth curate --help
+
+# Pretrain &amp; fine-tune enviGraph (configs default to decoder_rel_pos_buckets=4)
+./scripts/pretrain.sh configs/envigraph/pretrain_synthetic.json
+envigraph-eval bbd --config configs/envigraph/finetune.json --weights-dataset merged_xenobiotics_v1_depth1__qc_final --gpus 1
+
+# Summarize fold PR-AUC, exact Top-1/Top-5 accuracy, and Wilcoxon + BH tests
+envigraph-summarize --results-root results/ --output-dir summary/</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Citation -->
+    <section id="citation">
+      <div class="container">
+        <h2>Citation</h2>
+        <p class="lead">If you use <code>enviGraph</code> or <code>enviBioSynth</code> in your research, please cite our paper:</p>
+
+        <div class="code-block">
+          <button class="copy-btn" type="button">Copy</button>
+          <pre>@article{rijwan2026envigraph,
+  title         = {Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction},
+  author        = {Rijwan, Irsyaad and Brydon, Liam and Jared, Aidan and Wicker, J{\"o}rg Simon},
+  journal       = {arXiv preprint arXiv:2610.19640},
+  year          = {2026},
+  eprint        = {2610.19640},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2610.19640},
+  url           = {https://arxiv.org/abs/2610.19640},
+  note          = {Submitted to Journal of Cheminformatics}
+}</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        <strong>License:</strong> Python source code released under <a href="https://github.com/IrsyaadRJ/enviGraph/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GNU AGPL-3.0</a>.
+        Built upon <a href="https://github.com/MyCreativityOutlet/enviFormer" target="_blank" rel="noopener noreferrer">enviFormer</a> (AGPL-3.0),
+        <a href="https://github.com/coleygroup/Graph2SMILES" target="_blank" rel="noopener noreferrer">Graph2SMILES</a> (MIT),
+        <a href="https://github.com/enviPath/enviPath-python" target="_blank" rel="noopener noreferrer">enviPath-python</a> (MIT), and
+        Eawag <code>enviRule</code> 2.6.0 (LGPL-3.0).
+      </p>
+      <p>
+        School of Computer Science, University of Auckland &middot; <a href="https://github.com/IrsyaadRJ/enviGraph/blob/main/DATA_SOURCES.md" target="_blank" rel="noopener noreferrer">Data Sources</a> &middot; <a href="https://github.com/IrsyaadRJ/enviGraph/blob/main/REPRODUCIBILITY.md" target="_blank" rel="noopener noreferrer">Reproducibility Guide</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/results.js"></script>
+</body>
+</html>

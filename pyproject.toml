@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envigraph"
+version = "1.0.0"
+description = "enviBioSynth synthetic biodegradation data curation and enviGraph graph-to-sequence pathway prediction"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Irsyaad Rijwan", email = "irij533@aucklanduni.ac.nz" },
+    { name = "Liam Brydon" },
+    { name = "Aidan Jared" },
+    { name = "Jörg Simon Wicker" },
+]
+keywords = ["biodegradation", "cheminformatics", "graph-to-sequence", "transformer", "enviPath"]
+dependencies = [
+    "torch>=2.1",
+    "pytorch-lightning>=2.1",
+    "tensorboard>=2.14",
+    "rdkit>=2023.9",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "scipy>=1.11",
+    "networkx>=3.1",
+    "joblib>=1.3",
+    "tqdm>=4.66",
+    "matplotlib>=3.8",
+    "psutil>=5.9",
+    "py4j>=0.10.9.7",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "envipath-python>=0.2.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://irsyaadrj.github.io/enviGraph/"
+Repository = "https://github.com/IrsyaadRJ/enviGraph"
+Paper = "https://arxiv.org/abs/2610.19640"
+
+[project.scripts]
+envibiosynth = "envibiosynth.cli:main"
+envigraph-pretrain = "envigraph.scripts.pretrain_envigraph:main"
+envigraph-eval = "envigraph.scripts.experiments_envigraph:main"
+enviformer-pretrain = "envigraph.scripts.pretrain_enviformer:main"
+enviformer-eval = "envigraph.scripts.experiments_enviformer:main"
+envigraph-summarize = "envigraph.scripts.summarize_results:main"
+
+[tool.setuptools.packages.find]
+include = ["envibiosynth*", "envigraph*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "live_api: tests requiring live network access or enviPath credentials",
+]

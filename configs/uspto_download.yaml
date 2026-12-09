@@ -1,0 +1,20 @@
+default_output_dir: data
+
+datasets:
+  uspto_50k:
+    subset: "50k"
+    save_dir: "uspto/50k"
+    filename: "50k.txt"
+    description: "USPTO-50K reaction dataset (Schneider et al., 2016)"
+
+  uspto_mit:
+    subset: "MIT"
+    save_dir: "uspto/mit"
+    filename: "mit.txt"
+    description: "USPTO-MIT reaction dataset (Jin et al., 2017)"
+
+  uspto_stereo:
+    subset: "STEREO"
+    save_dir: "uspto/stereo"
+    filename: "stereo.txt"
+    description: "USPTO-Stereo reaction dataset (Schwaller et al., 2018)"
